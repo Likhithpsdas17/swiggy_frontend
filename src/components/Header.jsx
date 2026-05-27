@@ -4,7 +4,7 @@ import { BiSolidOffer } from "react-icons/bi";
 import { CgProfile } from "react-icons/cg";
 import { Link } from 'react-router-dom';
 import { useSelector } from 'react-redux';
-import Login from './login';
+import Login from './Login';
 
 function Header() {
   const cartItems = useSelector((store)=>store.cart.items)
