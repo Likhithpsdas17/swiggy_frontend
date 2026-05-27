@@ -27,7 +27,7 @@ import Error from './components/Erorr.jsx';
 import RestaurantDetails from './components/RestaurantDetails.jsx';
 import Timer from './components/Timer.jsx';
 import Cart from './components/Cart.jsx';
-import Login from './components/login.jsx';
+import Login from "./components/Login.jsx";
 
 const appRouter = createBrowserRouter([
     {
